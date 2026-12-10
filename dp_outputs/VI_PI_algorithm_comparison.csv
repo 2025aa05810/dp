@@ -1,0 +1,4 @@
+Product,VI Bellman sweeps,VI final change,VI runtime (s),PI improvement iterations,PI evaluation sweeps,PI runtime (s),VI initial value,PI initial value,Absolute value difference
+Asus Z10PE-D16 WS,13,0.0,0.08474010042846203,3,34,0.09195430018007755,-61948.475999999995,-61948.475999999995,0.0
+Western Digital WD2500AVVS,13,0.0,0.0772393997758627,3,22,0.06564569985494018,-1852.821,-1852.821,0.0
+ATI FirePro S9050,13,0.0,0.08569670002907515,3,22,0.09109669970348477,-294477.372,-294477.372,0.0
